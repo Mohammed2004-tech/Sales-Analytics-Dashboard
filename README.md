@@ -37,6 +37,4 @@ To transform raw sales data into meaningful insights and support data-driven bus
 ## Project File
 Sales_Analytics_Project.xlsx**
 
-Dashbard preview
-![Excel Sales Dashboard]
-(Screenshot%202026-12-01%20102528.png)
+
